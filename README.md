@@ -17,3 +17,5 @@ Me chamo **Thiago**, tenho 34 anos e estou em transição de carreira para a ár
 <a href="https://www.linkedin.com/in/SEU-USUARIO/" target="_blank">
   <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
 </a>
+
+![Thiago GitHub stats](https://github-readme-stats.vercel.app/api?username=euthiagobruno-boop&show_icons=true&theme=radical)
